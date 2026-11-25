@@ -18,36 +18,53 @@ Todas comparten la cabecera con **menú hamburguesa**, el botón de **modo claro
 ## Estructura del proyecto
 
 ```text
-Practica_RA2/
-├── index.html · buscar.html · detalle.html
-├── css/
-│   └── style.css              ← CSS compilado (no se edita a mano)
-├── scss/
-│   ├── style.scss             ← punto de entrada
-│   ├── _variables.scss        ← tokens del UI Kit + override de Bootstrap
-│   ├── _mixins.scss           ← desde(), foco-visible(), transicion()…
-│   ├── _temas.scss            ← hoja alternativa: modo claro / oscuro
-│   ├── _fuentes.scss          ← Inter en local
-│   ├── _base.scss
-│   ├── _header.scss
-│   ├── _botones.scss
-│   ├── _hero.scss
-│   ├── _cards.scss
-│   ├── _filas.scss
-│   ├── _formularios.scss
-│   ├── _buscar.scss
-│   ├── _detalle.scss
-│   ├── _footer.scss
-│   └── bootstrap/             ← código fuente Sass de Bootstrap 5.3.8
-├── js/
-│   ├── bootstrap.bundle.min.js  ← incluye Popper (menú hamburguesa, modal…)
-│   ├── catalogo.js              ← datos de las 12 películas y 7 series
-│   └── script.js                ← lógica propia
-├── fonts/                     ← Inter 400 · 500 · 700 (woff2)
-├── img/                       ← 19 carteles (600 × 900) + fotograma del destacado
+streamia-ra2/
+├── media-bruto/               ← recursos multimedia originales, sin optimizar
+│   ├── img/
+│   ├── audio/
+│   └── video/
+├── src/                       ← aplicación web (carpeta raíz del proyecto)
+│   ├── index.html · buscar.html · detalle.html
+│   ├── css/
+│   │   └── style.css          ← CSS compilado (no se edita a mano)
+│   ├── scss/
+│   │   ├── style.scss         ← punto de entrada
+│   │   ├── _variables.scss    ← tokens del UI Kit + override de Bootstrap
+│   │   ├── _mixins.scss       ← desde(), foco-visible(), transicion()…
+│   │   ├── _temas.scss        ← hoja alternativa: modo claro / oscuro
+│   │   ├── _fuentes.scss      ← Inter en local
+│   │   ├── _base.scss
+│   │   ├── _header.scss
+│   │   ├── _botones.scss
+│   │   ├── _hero.scss
+│   │   ├── _cards.scss
+│   │   ├── _filas.scss
+│   │   ├── _formularios.scss
+│   │   ├── _buscar.scss
+│   │   ├── _detalle.scss
+│   │   ├── _footer.scss
+│   │   └── bootstrap/         ← código fuente Sass de Bootstrap 5.3.8
+│   ├── js/
+│   │   ├── bootstrap.bundle.min.js  ← incluye Popper (menú hamburguesa, modal…)
+│   │   ├── catalogo.js              ← datos de las 12 películas y 7 series
+│   │   └── script.js                ← lógica propia
+│   ├── fonts/                 ← Inter 400 · 500 · 700 (woff2)
+│   └── media/                 ← recursos multimedia procesados y optimizados
+│       ├── img/               ← 19 carteles (600 × 900) + fotograma del destacado
+│       ├── audio/
+│       └── video/
 ├── capturas/                  ← capturas de la validación W3C
-└── .vscode/settings.json      ← configuración de Live Sass Compiler
+├── .vscode/settings.json      ← configuración de Live Sass Compiler
+├── LICENCIAS.md               ← procedencia y licencias de los recursos multimedia
+└── README.md
 ```
+
+> Las rutas que se citan en el resto de este documento (`js/`, `scss/`, `css/`…) son relativas a `src/`.
+
+## Recursos multimedia y licencias
+
+- `media-bruto/` guarda los recursos originales, sin optimizar. `src/media/` guarda los recursos ya procesados que usa la web.
+- La procedencia, el autor y la licencia de cada recurso (incluido el contenido generado con IA) están documentados en [`LICENCIAS.md`](LICENCIAS.md).
 
 ## Decisiones técnicas
 
@@ -68,9 +85,9 @@ Practica_RA2/
 
 1. Instala la extensión **Live Sass Compiler** (Glenn Marks).
 2. Abre la carpeta del proyecto en VS Code. La configuración ya está en `.vscode/settings.json`:
-   - compila **solo** `scss/style.scss`,
-   - guarda el resultado en `css/style.css`,
-   - ignora la carpeta `scss/bootstrap/`.
+   - compila **solo** `src/scss/style.scss`,
+   - guarda el resultado en `src/css/style.css`,
+   - ignora la carpeta `src/scss/bootstrap/`.
 3. Pulsa **Watch Sass** en la barra inferior.
 
 > Al compilar aparecen avisos *deprecation warning* que proceden del código de Bootstrap 5.3 (uso de `@import` y funciones antiguas de Sass). Son avisos, no errores: el CSS se genera correctamente.
@@ -78,7 +95,7 @@ Practica_RA2/
 ### Opción B · Terminal
 
 ```bash
-npx sass --no-source-map --quiet-deps scss/style.scss css/style.css
+npx sass --no-source-map --quiet-deps src/scss/style.scss src/css/style.css
 ```
 
 ## Validación W3C
@@ -86,7 +103,7 @@ npx sass --no-source-map --quiet-deps scss/style.scss css/style.css
 | Validador | Resultado |
 |---|---|
 | [HTML · validator.w3.org](https://validator.w3.org/) (`index.html`, `buscar.html`, `detalle.html`) | Sin errores |
-| [CSS · jigsaw.w3.org](https://jigsaw.w3.org/css-validator/) (`css/style.css`) | Sin errores |
+| [CSS · jigsaw.w3.org](https://jigsaw.w3.org/css-validator/) (`src/css/style.css`) | Sin errores |
 
 ![Validación HTML de index.html](capturas/validacion-html-index.png)
 ![Validación HTML de buscar.html](capturas/validacion-html-buscar.png)

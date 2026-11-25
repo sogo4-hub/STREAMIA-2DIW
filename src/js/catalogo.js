@@ -27,7 +27,7 @@ const CATALOGO = [
       "Richard Anderson"
     ],
     "argumento": "Durante la Primera Guerra Mundial, el coronel Dax intenta defender a tres soldados franceses acusados de cobardía tras el fracaso de un ataque imposible. El juicio enfrenta la vida de los hombres con los intereses del alto mando.",
-    "cartel": "img/senderos-de-gloria.jpg"
+    "cartel": "media/img/senderos-de-gloria.jpg"
   },
   {
     "id": "dune-parte-dos",
@@ -50,7 +50,7 @@ const CATALOGO = [
       "Stellan Skarsgård"
     ],
     "argumento": "Paul Atreides se incorpora a los Fremen de Arrakis para combatir a quienes destruyeron a su familia. Mientras crece su influencia, debe afrontar el conflicto entre su vínculo con Chani, la venganza y el futuro que anuncian sus visiones.",
-    "cartel": "img/dune-parte-dos.jpg"
+    "cartel": "media/img/dune-parte-dos.jpg"
   },
   {
     "id": "oppenheimer",
@@ -72,7 +72,7 @@ const CATALOGO = [
       "Kenneth Branagh"
     ],
     "argumento": "El físico J. Robert Oppenheimer dirige el laboratorio de Los Álamos durante el Proyecto Manhattan. La creación de la bomba atómica y las investigaciones políticas posteriores lo obligan a enfrentarse a las consecuencias personales y morales de su trabajo.",
-    "cartel": "img/oppenheimer.jpg"
+    "cartel": "media/img/oppenheimer.jpg"
   },
   {
     "id": "pobres-criaturas",
@@ -94,7 +94,7 @@ const CATALOGO = [
       "Margaret Qualley"
     ],
     "argumento": "Bella Baxter, una joven devuelta a la vida por un científico, descubre el mundo con una curiosidad sin límites. Un viaje por distintos países la lleva a cuestionar las convenciones sociales y a buscar su independencia.",
-    "cartel": "img/pobres-criaturas.jpg"
+    "cartel": "media/img/pobres-criaturas.jpg"
   },
   {
     "id": "el-padrino",
@@ -116,7 +116,7 @@ const CATALOGO = [
       "Talia Shire"
     ],
     "argumento": "En la Nueva York de los años cuarenta, Vito Corleone dirige una poderosa familia mafiosa. Una guerra entre clanes arrastra a su hijo Michael, inicialmente alejado de los negocios familiares, a una lucha por el poder y la supervivencia.",
-    "cartel": "img/el-padrino.jpg"
+    "cartel": "media/img/el-padrino.jpg"
   },
   {
     "id": "blade-runner",
@@ -138,7 +138,7 @@ const CATALOGO = [
       "Joanna Cassidy"
     ],
     "argumento": "En un Los Ángeles futurista, Rick Deckard recibe la misión de localizar a varios replicantes fugitivos. Su investigación lo enfrenta a seres artificiales que buscan prolongar su vida y cuestiona la frontera entre lo humano y lo fabricado.",
-    "cartel": "img/blade-runner.jpg"
+    "cartel": "media/img/blade-runner.jpg"
   },
   {
     "id": "amelie",
@@ -160,7 +160,7 @@ const CATALOGO = [
       "Isabelle Nanty"
     ],
     "argumento": "Una joven camarera de Montmartre decide mejorar en secreto la vida de las personas que la rodean. Sus pequeñas intervenciones la acercan a un muchacho peculiar y la obligan a afrontar sus propios miedos y su soledad.",
-    "cartel": "img/amelie.jpg"
+    "cartel": "media/img/amelie.jpg"
   },
   {
     "id": "la-chaqueta-metalica",
@@ -179,7 +179,7 @@ const CATALOGO = [
       "Adam Baldwin"
     ],
     "argumento": "Un grupo de reclutas estadounidenses soporta un entrenamiento militar brutal antes de ser enviado a Vietnam. A través del soldado Joker, la película muestra cómo la disciplina y el combate transforman y deshumanizan a los hombres.",
-    "cartel": "img/la-chaqueta-metalica.jpg"
+    "cartel": "media/img/la-chaqueta-metalica.jpg"
   },
   {
     "id": "apocalypse-now",
@@ -201,7 +201,7 @@ const CATALOGO = [
       "Dennis Hopper"
     ],
     "argumento": "Durante la guerra de Vietnam, el capitán Willard remonta un río para encontrar y eliminar al coronel Kurtz, un oficial que ha actuado al margen del mando militar. El viaje lo sumerge en la violencia y la pérdida de sentido de la guerra.",
-    "cartel": "img/apocalypse-now.jpg"
+    "cartel": "media/img/apocalypse-now.jpg"
   },
   {
     "id": "salvar-al-soldado-ryan",
@@ -225,7 +225,7 @@ const CATALOGO = [
       "Jeremy Davies"
     ],
     "argumento": "Tras el desembarco de Normandía, el capitán Miller y su patrulla reciben la orden de encontrar al soldado James Ryan, cuyos hermanos han muerto en combate. La búsqueda les plantea cuánto puede costar salvar una sola vida.",
-    "cartel": "img/salvar-al-soldado-ryan.jpg"
+    "cartel": "media/img/salvar-al-soldado-ryan.jpg"
   },
   {
     "id": "1917",
@@ -247,7 +247,7 @@ const CATALOGO = [
       "Andrew Scott"
     ],
     "argumento": "En la Primera Guerra Mundial, dos soldados británicos deben cruzar territorio enemigo para entregar una orden que detenga un ataque condenado al fracaso. Su misión contrarreloj podría salvar a cientos de hombres, incluido el hermano de uno de ellos.",
-    "cartel": "img/1917.jpg"
+    "cartel": "media/img/1917.jpg"
   },
   {
     "id": "sin-novedad-en-el-frente",
@@ -269,7 +269,7 @@ const CATALOGO = [
       "Devid Striesow"
     ],
     "argumento": "Paul Bäumer y sus amigos se alistan con entusiasmo en el ejército alemán durante la Primera Guerra Mundial. La vida en las trincheras destruye pronto sus expectativas y los enfrenta al hambre, el miedo y la brutalidad del frente.",
-    "cartel": "img/sin-novedad-en-el-frente.jpg"
+    "cartel": "media/img/sin-novedad-en-el-frente.jpg"
   },
   {
     "id": "the-bear",
@@ -292,7 +292,7 @@ const CATALOGO = [
       "Matty Matheson"
     ],
     "argumento": "Carmy, un chef de alta cocina, regresa a Chicago para hacerse cargo del negocio de bocadillos de su hermano fallecido. Entre deudas, tensiones familiares y un equipo difícil de coordinar, intenta transformar el restaurante y encontrar su lugar.",
-    "cartel": "img/the-bear.jpg"
+    "cartel": "media/img/the-bear.jpg"
   },
   {
     "id": "shogun",
@@ -316,7 +316,7 @@ const CATALOGO = [
       "Shinnosuke Abe"
     ],
     "argumento": "En el Japón de 1600, un navegante inglés llega a un país dividido por las luchas de poder. Su relación con el señor Toranaga y con la intérprete Mariko lo sitúa en el centro de una compleja disputa política y cultural.",
-    "cartel": "img/shogun.jpg"
+    "cartel": "media/img/shogun.jpg"
   },
   {
     "id": "separacion-severance",
@@ -341,7 +341,7 @@ const CATALOGO = [
       "Dichen Lachman"
     ],
     "argumento": "Los empleados de Lumon se someten a una intervención que separa sus recuerdos laborales de los personales. Cuando Mark y sus compañeros comienzan a cuestionar su trabajo, descubren indicios de que la empresa oculta algo inquietante.",
-    "cartel": "img/separacion-severance.jpg"
+    "cartel": "media/img/separacion-severance.jpg"
   },
   {
     "id": "breaking-bad",
@@ -366,7 +366,7 @@ const CATALOGO = [
       "Jonathan Banks"
     ],
     "argumento": "Walter White, un profesor de química diagnosticado de cáncer, empieza a fabricar metanfetamina con un antiguo alumno para asegurar el futuro de su familia. Su entrada en el narcotráfico transforma sus relaciones y lo arrastra a una espiral de violencia y ambición.",
-    "cartel": "img/breaking-bad.jpg"
+    "cartel": "media/img/breaking-bad.jpg"
   },
   {
     "id": "dark",
@@ -391,7 +391,7 @@ const CATALOGO = [
       "Mark Waschke"
     ],
     "argumento": "La desaparición de unos niños en Winden revela secretos que conectan a cuatro familias. La investigación descubre vínculos entre distintas épocas y un entramado de viajes temporales que pone en duda la posibilidad de cambiar el destino.",
-    "cartel": "img/dark.jpg"
+    "cartel": "media/img/dark.jpg"
   },
   {
     "id": "the-office",
@@ -416,7 +416,7 @@ const CATALOGO = [
       "Brian Baumgartner"
     ],
     "argumento": "Un equipo documental sigue el día a día de los empleados de Dunder Mifflin, una empresa papelera de Scranton. Las ocurrencias de su jefe, las rivalidades y las relaciones entre compañeros convierten la rutina de oficina en una comedia incómoda.",
-    "cartel": "img/the-office.jpg"
+    "cartel": "media/img/the-office.jpg"
   },
   {
     "id": "hermanos-de-sangre",
@@ -442,6 +442,6 @@ const CATALOGO = [
       "Ross McCall"
     ],
     "argumento": "La miniserie reconstruye el recorrido de la Compañía Easy de paracaidistas estadounidenses durante la Segunda Guerra Mundial, desde su entrenamiento hasta el final del conflicto en Europa. Sus protagonistas afrontan el combate, las pérdidas y los vínculos entre soldados.",
-    "cartel": "img/hermanos-de-sangre.jpg"
+    "cartel": "media/img/hermanos-de-sangre.jpg"
   }
 ];

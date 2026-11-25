@@ -1,17 +1,17 @@
 {
     "liveSassCompile.settings.includeItems": [
-        "/scss/style.scss"
+        "/src/scss/style.scss"
     ],
     "liveSassCompile.settings.excludeList": [
         "/**/node_modules/**",
         "/.vscode/**",
-        "/scss/bootstrap/**"
+        "/src/scss/bootstrap/**"
     ],
     "liveSassCompile.settings.formats": [
         {
             "format": "expanded",
             "extensionName": ".css",
-            "savePath": "/css"
+            "savePath": "/src/css"
         }
     ],
     "liveSassCompile.settings.generateMap": false
