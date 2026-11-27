@@ -126,6 +126,23 @@
   }
 }
 
+// Botón de música: altavoz tachado (apagada) o con ondas (sonando)
+.btn-musica {
+  .icono-musica-on {
+    display: none;
+  }
+
+  &[aria-pressed="true"] {
+    .icono-musica-off {
+      display: none;
+    }
+
+    .icono-musica-on {
+      display: block;
+    }
+  }
+}
+
 // Botón de tema: luna en modo claro, sol en modo oscuro
 .btn-tema {
   .icono-sol {

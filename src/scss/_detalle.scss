@@ -52,6 +52,7 @@
 
     img {
       aspect-ratio: 2 / 3;
+      object-fit: cover;   // los carteles nuevos son 3:4 y se recortan sin deformarse
       border-radius: $border-radius;
     }
 
@@ -120,4 +121,24 @@
   height: 1.125rem;
   margin-right: .375rem;
   vertical-align: -.15em;
+}
+
+// Icono del botón Reproducir: archivo externo media/img/play-fill.svg
+// (Bootstrap Icons). Un <img> no hereda currentColor, así que se pinta
+// en blanco (el color del texto del botón) con un filtro.
+.btn-ficha__icono {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-right: .375rem;
+  vertical-align: -.15em;
+  filter: brightness(0) invert(1);
+}
+
+// Reproductor de vídeo del modal (fondo negro para vídeos verticales o cuadrados)
+.reproductor {
+  background-color: #000;
+
+  video {
+    object-fit: contain;
+  }
 }

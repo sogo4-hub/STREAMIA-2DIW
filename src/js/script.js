@@ -5,8 +5,9 @@
    2. Validación de formularios con los estilos de Bootstrap
    3. Botones "Mi lista" (guardados en localStorage)
    4. Búsqueda y filtros de buscar.html
-   5. Aviso del botón "Reproducir"
+   5. Botón "Reproducir": vídeo de la película (o aviso en las series)
    6. Ficha dinámica de detalle.html?id=... (datos de catalogo.js)
+   7. Música de fondo (activar / desactivar)
    ============================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -16,6 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarMiLista();
   iniciarBusqueda();
   iniciarReproductor();
+  iniciarMusica();
 });
 
 /* Lectura y escritura segura de localStorage */
@@ -235,13 +237,49 @@ function iniciarBusqueda() {
 }
 
 /* ---------- 5. REPRODUCIR ---------- */
+// Las películas abren su vídeo en un modal; las series (sin vídeo)
+// siguen mostrando el aviso de "próximamente"
 function iniciarReproductor() {
   const boton = document.getElementById("btn-reproducir");
   const aviso = document.getElementById("aviso-reproductor");
   if (!boton || !aviso || !window.bootstrap) return;
 
   const toast = bootstrap.Toast.getOrCreateInstance(aviso);
-  boton.addEventListener("click", () => toast.show());
+  const modal = document.getElementById("modal-video");
+  const video = document.getElementById("video-reproductor");
+  const musica = document.getElementById("musica-fondo");
+  let musicaEnPausa = false;
+
+  boton.addEventListener("click", () => {
+    const ruta = boton.dataset.video;
+    if (!ruta || !modal || !video) {
+      toast.show();
+      return;
+    }
+    if (video.getAttribute("src") !== ruta) video.setAttribute("src", ruta);
+    bootstrap.Modal.getOrCreateInstance(modal).show();
+  });
+
+  if (!modal || !video) return;
+
+  // Al abrir: se pausa la música de fondo y empieza el vídeo
+  modal.addEventListener("shown.bs.modal", () => {
+    if (musica && !musica.paused) {
+      musica.pause();
+      musicaEnPausa = true;
+    }
+    video.play().catch(() => { /* el usuario puede pulsar play */ });
+  });
+
+  // Al cerrar: se para el vídeo y vuelve la música si estaba sonando
+  modal.addEventListener("hidden.bs.modal", () => {
+    video.pause();
+    video.currentTime = 0;
+    if (musicaEnPausa) {
+      musica.play().catch(() => {});
+      musicaEnPausa = false;
+    }
+  });
 }
 
 /* ---------- 6. FICHA DINÁMICA (detalle.html?id=...) ---------- */
@@ -277,6 +315,13 @@ function iniciarDetalle() {
 
   document.getElementById("detalle-argumento").textContent = item.argumento;
   document.querySelector(".detalle .btn-mi-lista").dataset.id = item.id;
+
+  // Vídeo del botón Reproducir (solo las películas tienen vídeo)
+  const reproducir = document.getElementById("btn-reproducir");
+  if (item.video) reproducir.dataset.video = item.video;
+  else delete reproducir.dataset.video;
+  const tituloVideo = document.getElementById("modal-video-titulo");
+  if (tituloVideo) tituloVideo.textContent = item.titulo;
 
   // Ficha técnica: se crean los <dt>/<dd> con el DOM
   const filas = [];
@@ -321,4 +366,64 @@ function iniciarDetalle() {
       `${c.anio} · ${c.tipo === "serie" ? "Serie" : "Película"} · ${c.genero}`;
     return nodo;
   }));
+}
+
+/* ---------- 7. MÚSICA DE FONDO ---------- */
+// Empieza apagada. Si se activa, se recuerda (localStorage) y al cambiar
+// de página continúa por donde iba (sessionStorage). Si el navegador
+// bloquea la reproducción automática, arranca con la primera interacción.
+function iniciarMusica() {
+  const boton = document.getElementById("btn-musica");
+  const audio = document.getElementById("musica-fondo");
+  if (!boton || !audio) return;
+
+  audio.volume = 0.4;
+
+  const pintar = (sonando) => {
+    boton.setAttribute("aria-pressed", String(sonando));
+    boton.setAttribute("aria-label", sonando ? "Desactivar música de fondo" : "Activar música de fondo");
+  };
+
+  const sonar = () => audio.play().then(() => pintar(true));
+
+  boton.addEventListener("click", () => {
+    if (audio.paused) {
+      sonar().catch(() => pintar(false));
+      guardar("streamia-musica", "on");
+    } else {
+      audio.pause();
+      pintar(false);
+      guardar("streamia-musica", "off");
+    }
+  });
+
+  // Posición de la canción al salir de la página
+  window.addEventListener("pagehide", () => {
+    try {
+      sessionStorage.setItem("streamia-musica-tiempo", String(audio.currentTime));
+    } catch (error) { /* sin sessionStorage empieza desde el principio */ }
+  });
+
+  pintar(false);
+  if (leer("streamia-musica", "off") !== "on") return;
+
+  let tiempo = 0;
+  try {
+    tiempo = parseFloat(sessionStorage.getItem("streamia-musica-tiempo")) || 0;
+  } catch (error) { /* se queda en 0 */ }
+  audio.addEventListener("loadedmetadata", () => {
+    if (tiempo < audio.duration) audio.currentTime = tiempo;
+  }, { once: true });
+
+  sonar().catch(() => {
+    // Reproducción automática bloqueada: se espera a la primera interacción
+    const reintentar = (evento) => {
+      if (boton.contains(evento.target)) return; // el propio botón ya la gestiona
+      document.removeEventListener("pointerdown", reintentar);
+      document.removeEventListener("keydown", reintentar);
+      if (leer("streamia-musica", "off") === "on" && audio.paused) sonar().catch(() => {});
+    };
+    document.addEventListener("pointerdown", reintentar);
+    document.addEventListener("keydown", reintentar);
+  });
 }

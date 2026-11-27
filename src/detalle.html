@@ -25,13 +25,18 @@
         <a class="navbar-brand marca" href="index.html">STREAMIA</a>
 
         <div class="acciones ms-auto order-lg-last">
+          <button type="button" class="btn-icono btn-musica" id="btn-musica" aria-pressed="false" aria-label="Activar música de fondo">
+            <svg class="icono-musica-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg>
+            <svg class="icono-musica-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <span class="btn-musica__texto d-none d-xxl-inline">Música</span>
+          </button>
           <button type="button" class="btn-icono btn-tema" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro">
-            <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icono-luna" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"/></svg>
+            <svg class="icono-sol" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
             <span class="btn-tema__texto d-none d-xxl-inline">Modo oscuro</span>
           </button>
           <button type="button" class="btn-icono" data-bs-toggle="modal" data-bs-target="#modal-acceso" aria-label="Perfil: iniciar sesión o registrarse">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/><path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/></svg>
             <span class="d-none d-lg-inline">Perfil</span>
           </button>
         </div>
@@ -65,14 +70,14 @@
             <h1 class="detalle__titulo" id="detalle-titulo">Senderos de gloria</h1>
             <p class="detalle__datos" id="detalle-datos">1957 · 88 min · Bélico</p>
             <div class="detalle__acciones">
-              <button type="button" class="btn btn-primary btn-ficha" id="btn-reproducir"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Reproducir</button>
-              <button type="button" class="btn btn-primary btn-ficha btn-mi-lista" data-id="senderos-de-gloria" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Mi lista</button>
+              <button type="button" class="btn btn-primary btn-ficha" id="btn-reproducir" data-video="media/video/senderos-de-gloria_optimizado.mp4"><img class="btn-ficha__icono" src="media/img/play-fill.svg" width="16" height="16" alt="">Reproducir</button>
+              <button type="button" class="btn btn-primary btn-ficha btn-mi-lista" data-id="senderos-de-gloria" aria-pressed="false"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"/></svg>Mi lista</button>
             </div>
           </div>
 
           <div class="col-12 col-md-4 col-xl-3 order-1 order-md-2">
             <figure class="detalle__poster">
-              <img class="imagen-adaptable" id="detalle-cartel" src="media/img/senderos-de-gloria.jpg" width="600" height="900" alt="Cartel de Senderos de gloria">
+              <img class="imagen-adaptable" id="detalle-cartel" src="media/img/Peliculas/senderos-de-gloria_optimizado.webp" width="896" height="1200" alt="Cartel de Senderos de gloria">
             </figure>
           </div>
 
@@ -108,55 +113,55 @@
         <ul class="fila row flex-nowrap g-3" id="lista-relacionadas">
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/la-chaqueta-metalica.jpg" width="600" height="900" alt="Cartel de La chaqueta metálica" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-batalla-de-argel.jpeg" width="896" height="1200" alt="Cartel de La batalla de Argel" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-chaqueta-metalica" class="stretched-link">La chaqueta metálica</a></h3>
-                <p class="tarjeta__meta">1987 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-batalla-de-argel" class="stretched-link">La batalla de Argel</a></h3>
+                <p class="tarjeta__meta">1966 · Película · Bélico</p>
               </div>
             </article>
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/apocalypse-now.jpg" width="600" height="900" alt="Cartel de Apocalypse Now" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/troya_optimizado.webp" width="896" height="1200" alt="Cartel de Troya" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=apocalypse-now" class="stretched-link">Apocalypse Now</a></h3>
-                <p class="tarjeta__meta">1979 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=troya" class="stretched-link">Troya</a></h3>
+                <p class="tarjeta__meta">2004 · Película · Bélico</p>
               </div>
             </article>
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/salvar-al-soldado-ryan.jpg" width="600" height="900" alt="Cartel de Salvar al soldado Ryan" loading="lazy">
-              <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=salvar-al-soldado-ryan" class="stretched-link">Salvar al soldado Ryan</a></h3>
-                <p class="tarjeta__meta">1998 · Película · Bélico</p>
-              </div>
-            </article>
-          </li>
-          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
-            <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/1917.jpg" width="600" height="900" alt="Cartel de 1917" loading="lazy">
-              <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=1917" class="stretched-link">1917</a></h3>
-                <p class="tarjeta__meta">2019 · Película · Bélico</p>
-              </div>
-            </article>
-          </li>
-          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
-            <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/sin-novedad-en-el-frente.jpg" width="600" height="900" alt="Cartel de Sin novedad en el frente" loading="lazy">
-              <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=sin-novedad-en-el-frente" class="stretched-link">Sin novedad en el frente</a></h3>
-                <p class="tarjeta__meta">2022 · Película · Bélico</p>
-              </div>
-            </article>
-          </li>
-          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
-            <article class="tarjeta">
-              <img class="tarjeta__cartel" src="media/img/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=hermanos-de-sangre" class="stretched-link">Hermanos de sangre</a></h3>
                 <p class="tarjeta__meta">2001 · Serie · Bélico</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
+            <article class="tarjeta">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/interstellar.jpeg" width="896" height="1200" alt="Cartel de Interstellar" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=interstellar" class="stretched-link">Interstellar</a></h3>
+                <p class="tarjeta__meta">2014 · Película · Ciencia ficción</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
+            <article class="tarjeta">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/joker.jpeg" width="896" height="1200" alt="Cartel de Joker" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=joker" class="stretched-link">Joker</a></h3>
+                <p class="tarjeta__meta">2019 · Película · Crimen</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
+            <article class="tarjeta">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-guerra-de-las-galaxias.jpeg" width="896" height="1200" alt="Cartel de La guerra de las galaxias" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-guerra-de-las-galaxias" class="stretched-link">La guerra de las galaxias</a></h3>
+                <p class="tarjeta__meta">1977 · Película · Ciencia ficción</p>
               </div>
             </article>
           </li>
@@ -168,7 +173,7 @@
     <template id="plantilla-tarjeta">
       <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
         <article class="tarjeta">
-          <img class="tarjeta__cartel" src="media/img/senderos-de-gloria.jpg" width="600" height="900" alt="" loading="lazy">
+          <img class="tarjeta__cartel" src="media/img/Peliculas/senderos-de-gloria_optimizado.webp" width="896" height="1200" alt="" loading="lazy">
           <div class="tarjeta__cuerpo">
             <h3 class="tarjeta__titulo"><a href="detalle.html" class="stretched-link">Título</a></h3>
             <p class="tarjeta__meta">Año · Tipo · Género</p>
@@ -272,6 +277,25 @@
     </div>
   </div>
 
+  <!-- Reproductor: vídeo de la película (script.js carga el de cada ficha) -->
+  <div class="modal fade modal-video" id="modal-video" tabindex="-1" aria-labelledby="modal-video-titulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modal-video-titulo">Senderos de gloria</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="ratio ratio-16x9 reproductor">
+            <video id="video-reproductor" src="media/video/senderos-de-gloria_optimizado.mp4" controls playsinline preload="none">
+              Tu navegador no puede reproducir este vídeo.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Aviso del botón Reproducir -->
   <div class="toast-container position-fixed bottom-0 end-0 p-3">
     <div class="toast" id="aviso-reproductor" role="status" aria-live="polite" aria-atomic="true">
@@ -281,6 +305,9 @@
       </div>
     </div>
   </div>
+
+  <!-- Música de fondo (se activa y desactiva con el botón de la cabecera) -->
+  <audio id="musica-fondo" src="media/audio/late-night-at-the-pier_optimizado.mp3" loop preload="none"></audio>
 
   <!-- JavaScript de Bootstrap (incluye Popper), datos y lógica propia -->
   <script src="js/bootstrap.bundle.min.js"></script>

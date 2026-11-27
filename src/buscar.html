@@ -25,13 +25,18 @@
         <a class="navbar-brand marca" href="index.html">STREAMIA</a>
 
         <div class="acciones ms-auto order-lg-last">
+          <button type="button" class="btn-icono btn-musica" id="btn-musica" aria-pressed="false" aria-label="Activar música de fondo">
+            <svg class="icono-musica-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg>
+            <svg class="icono-musica-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <span class="btn-musica__texto d-none d-xxl-inline">Música</span>
+          </button>
           <button type="button" class="btn-icono btn-tema" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro">
-            <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="icono-luna" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"/></svg>
+            <svg class="icono-sol" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg>
             <span class="btn-tema__texto d-none d-xxl-inline">Modo oscuro</span>
           </button>
           <button type="button" class="btn-icono" data-bs-toggle="modal" data-bs-target="#modal-acceso" aria-label="Perfil: iniciar sesión o registrarse">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/><path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/></svg>
             <span class="d-none d-lg-inline">Perfil</span>
           </button>
         </div>
@@ -74,17 +79,21 @@
           <option value="belico">Bélico</option>
           <option value="ciencia-ficcion">Ciencia ficción</option>
           <option value="comedia">Comedia</option>
+          <option value="crimen">Crimen</option>
           <option value="drama">Drama</option>
+          <option value="romance">Romance</option>
+          <option value="terror">Terror</option>
+          <option value="western">Western</option>
         </select>
       </div>
 
       <section aria-labelledby="resultados-titulo">
         <h2 class="busqueda__resultados" id="resultados-titulo">Resultados</h2>
-        <p class="busqueda__contador" id="contador" aria-live="polite">19 resultados</p>
+        <p class="busqueda__contador" id="contador" aria-live="polite">34 resultados</p>
         <ul class="resultados row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 row-cols-xxl-6 g-3 g-md-4 list-unstyled" id="lista-resultados">
           <li class="col">
             <article class="tarjeta" data-id="senderos-de-gloria" data-tipo="pelicula" data-genero="belico" data-titulo="senderos de gloria paths of glory">
-              <img class="tarjeta__cartel" src="media/img/senderos-de-gloria.jpg" width="600" height="900" alt="Cartel de Senderos de gloria" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/senderos-de-gloria_optimizado.webp" width="896" height="1200" alt="Cartel de Senderos de gloria" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=senderos-de-gloria" class="stretched-link">Senderos de gloria</a></h3>
                 <p class="tarjeta__meta">1957 · Película · Bélico</p>
@@ -92,107 +101,242 @@
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="dune-parte-dos" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="dune: parte dos">
-              <img class="tarjeta__cartel" src="media/img/dune-parte-dos.jpg" width="600" height="900" alt="Cartel de Dune: Parte dos" loading="lazy">
+            <article class="tarjeta" data-id="interstellar" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="interstellar">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/interstellar.jpeg" width="896" height="1200" alt="Cartel de Interstellar" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=dune-parte-dos" class="stretched-link">Dune: Parte dos</a></h3>
-                <p class="tarjeta__meta">2024 · Película · Ciencia ficción</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=interstellar" class="stretched-link">Interstellar</a></h3>
+                <p class="tarjeta__meta">2014 · Película · Ciencia ficción</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="oppenheimer" data-tipo="pelicula" data-genero="drama" data-titulo="oppenheimer">
-              <img class="tarjeta__cartel" src="media/img/oppenheimer.jpg" width="600" height="900" alt="Cartel de Oppenheimer" loading="lazy">
+            <article class="tarjeta" data-id="joker" data-tipo="pelicula" data-genero="crimen" data-titulo="joker">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/joker.jpeg" width="896" height="1200" alt="Cartel de Joker" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=oppenheimer" class="stretched-link">Oppenheimer</a></h3>
-                <p class="tarjeta__meta">2023 · Película · Drama</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=joker" class="stretched-link">Joker</a></h3>
+                <p class="tarjeta__meta">2019 · Película · Crimen</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="pobres-criaturas" data-tipo="pelicula" data-genero="comedia" data-titulo="pobres criaturas">
-              <img class="tarjeta__cartel" src="media/img/pobres-criaturas.jpg" width="600" height="900" alt="Cartel de Pobres criaturas" loading="lazy">
+            <article class="tarjeta" data-id="la-batalla-de-argel" data-tipo="pelicula" data-genero="belico" data-titulo="la batalla de argel la battaglia di algeri">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-batalla-de-argel.jpeg" width="896" height="1200" alt="Cartel de La batalla de Argel" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=pobres-criaturas" class="stretched-link">Pobres criaturas</a></h3>
-                <p class="tarjeta__meta">2023 · Película · Comedia</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-batalla-de-argel" class="stretched-link">La batalla de Argel</a></h3>
+                <p class="tarjeta__meta">1966 · Película · Bélico</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="el-padrino" data-tipo="pelicula" data-genero="drama" data-titulo="el padrino">
-              <img class="tarjeta__cartel" src="media/img/el-padrino.jpg" width="600" height="900" alt="Cartel de El padrino" loading="lazy">
+            <article class="tarjeta" data-id="la-guerra-de-las-galaxias" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="la guerra de las galaxias star wars">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-guerra-de-las-galaxias.jpeg" width="896" height="1200" alt="Cartel de La guerra de las galaxias" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=el-padrino" class="stretched-link">El padrino</a></h3>
-                <p class="tarjeta__meta">1972 · Película · Drama</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-guerra-de-las-galaxias" class="stretched-link">La guerra de las galaxias</a></h3>
+                <p class="tarjeta__meta">1977 · Película · Ciencia ficción</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="blade-runner" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="blade runner">
-              <img class="tarjeta__cartel" src="media/img/blade-runner.jpg" width="600" height="900" alt="Cartel de Blade Runner" loading="lazy">
+            <article class="tarjeta" data-id="la-hija-de-ryan" data-tipo="pelicula" data-genero="romance" data-titulo="la hija de ryan ryan&#x27;s daughter">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-hija-de-ryan.jpeg" width="896" height="1200" alt="Cartel de La hija de Ryan" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=blade-runner" class="stretched-link">Blade Runner</a></h3>
-                <p class="tarjeta__meta">1982 · Película · Ciencia ficción</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-hija-de-ryan" class="stretched-link">La hija de Ryan</a></h3>
+                <p class="tarjeta__meta">1970 · Película · Romance</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="amelie" data-tipo="pelicula" data-genero="comedia" data-titulo="amélie">
-              <img class="tarjeta__cartel" src="media/img/amelie.jpg" width="600" height="900" alt="Cartel de Amélie" loading="lazy">
+            <article class="tarjeta" data-id="la-mision" data-tipo="pelicula" data-genero="drama" data-titulo="la misión the mission">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-mision.jpeg" width="896" height="1200" alt="Cartel de La misión" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=amelie" class="stretched-link">Amélie</a></h3>
-                <p class="tarjeta__meta">2001 · Película · Comedia</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-mision" class="stretched-link">La misión</a></h3>
+                <p class="tarjeta__meta">1986 · Película · Drama</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="la-chaqueta-metalica" data-tipo="pelicula" data-genero="belico" data-titulo="la chaqueta metálica">
-              <img class="tarjeta__cartel" src="media/img/la-chaqueta-metalica.jpg" width="600" height="900" alt="Cartel de La chaqueta metálica" loading="lazy">
+            <article class="tarjeta" data-id="la-noche-del-cazador" data-tipo="pelicula" data-genero="terror" data-titulo="la noche del cazador the night of the hunter">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-noche-del-cazador.jpeg" width="896" height="1200" alt="Cartel de La noche del cazador" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-chaqueta-metalica" class="stretched-link">La chaqueta metálica</a></h3>
-                <p class="tarjeta__meta">1987 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-noche-del-cazador" class="stretched-link">La noche del cazador</a></h3>
+                <p class="tarjeta__meta">1955 · Película · Terror</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="apocalypse-now" data-tipo="pelicula" data-genero="belico" data-titulo="apocalypse now">
-              <img class="tarjeta__cartel" src="media/img/apocalypse-now.jpg" width="600" height="900" alt="Cartel de Apocalypse Now" loading="lazy">
+            <article class="tarjeta" data-id="la-parada-de-los-monstruos" data-tipo="pelicula" data-genero="terror" data-titulo="la parada de los monstruos freaks">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-parada-de-los-monstruos.jpeg" width="896" height="1200" alt="Cartel de La parada de los monstruos" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=apocalypse-now" class="stretched-link">Apocalypse Now</a></h3>
-                <p class="tarjeta__meta">1979 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-parada-de-los-monstruos" class="stretched-link">La parada de los monstruos</a></h3>
+                <p class="tarjeta__meta">1932 · Película · Terror</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="salvar-al-soldado-ryan" data-tipo="pelicula" data-genero="belico" data-titulo="salvar al soldado ryan">
-              <img class="tarjeta__cartel" src="media/img/salvar-al-soldado-ryan.jpg" width="600" height="900" alt="Cartel de Salvar al soldado Ryan" loading="lazy">
+            <article class="tarjeta" data-id="la-tentacion-vive-arriba" data-tipo="pelicula" data-genero="comedia" data-titulo="la tentación vive arriba the seven year itch">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-tentacion-vive-arriba.jpeg" width="896" height="1200" alt="Cartel de La tentación vive arriba" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=salvar-al-soldado-ryan" class="stretched-link">Salvar al soldado Ryan</a></h3>
-                <p class="tarjeta__meta">1998 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-tentacion-vive-arriba" class="stretched-link">La tentación vive arriba</a></h3>
+                <p class="tarjeta__meta">1955 · Película · Comedia</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="1917" data-tipo="pelicula" data-genero="belico" data-titulo="1917">
-              <img class="tarjeta__cartel" src="media/img/1917.jpg" width="600" height="900" alt="Cartel de 1917" loading="lazy">
+            <article class="tarjeta" data-id="la-vida-de-brian" data-tipo="pelicula" data-genero="comedia" data-titulo="la vida de brian life of brian">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/la-vida-de-brian.jpeg" width="896" height="1200" alt="Cartel de La vida de Brian" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=1917" class="stretched-link">1917</a></h3>
-                <p class="tarjeta__meta">2019 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-vida-de-brian" class="stretched-link">La vida de Brian</a></h3>
+                <p class="tarjeta__meta">1979 · Película · Comedia</p>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="tarjeta" data-id="sin-novedad-en-el-frente" data-tipo="pelicula" data-genero="belico" data-titulo="sin novedad en el frente">
-              <img class="tarjeta__cartel" src="media/img/sin-novedad-en-el-frente.jpg" width="600" height="900" alt="Cartel de Sin novedad en el frente" loading="lazy">
+            <article class="tarjeta" data-id="ladron-de-bicicletas" data-tipo="pelicula" data-genero="drama" data-titulo="ladrón de bicicletas ladri di biciclette">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/ladron-de-bicicletas.jpeg" width="896" height="1200" alt="Cartel de Ladrón de bicicletas" loading="lazy">
               <div class="tarjeta__cuerpo">
-                <h3 class="tarjeta__titulo"><a href="detalle.html?id=sin-novedad-en-el-frente" class="stretched-link">Sin novedad en el frente</a></h3>
-                <p class="tarjeta__meta">2022 · Película · Bélico</p>
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=ladron-de-bicicletas" class="stretched-link">Ladrón de bicicletas</a></h3>
+                <p class="tarjeta__meta">1948 · Película · Drama</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="lo-que-el-viento-se-llevo" data-tipo="pelicula" data-genero="romance" data-titulo="lo que el viento se llevó gone with the wind">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/lo-que-el-viento-se-llevo.jpeg" width="896" height="1200" alt="Cartel de Lo que el viento se llevó" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=lo-que-el-viento-se-llevo" class="stretched-link">Lo que el viento se llevó</a></h3>
+                <p class="tarjeta__meta">1939 · Película · Romance</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="mas-dura-sera-la-caida" data-tipo="pelicula" data-genero="drama" data-titulo="más dura será la caída the harder they fall">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/mas-dura-sera-la-caida.jpeg" width="896" height="1200" alt="Cartel de Más dura será la caída" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=mas-dura-sera-la-caida" class="stretched-link">Más dura será la caída</a></h3>
+                <p class="tarjeta__meta">1956 · Película · Drama</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="matrix" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="matrix the matrix">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/matrix_optimizado.webp" width="896" height="1200" alt="Cartel de Matrix" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=matrix" class="stretched-link">Matrix</a></h3>
+                <p class="tarjeta__meta">1999 · Película · Ciencia ficción</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="nosferatu" data-tipo="pelicula" data-genero="terror" data-titulo="nosferatu nosferatu, eine symphonie des grauens">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/nosferatu.jpeg" width="896" height="1200" alt="Cartel de Nosferatu" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=nosferatu" class="stretched-link">Nosferatu</a></h3>
+                <p class="tarjeta__meta">1922 · Película · Terror</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="origen" data-tipo="pelicula" data-genero="ciencia-ficcion" data-titulo="origen inception">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/origen.jpeg" width="896" height="1200" alt="Cartel de Origen" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=origen" class="stretched-link">Origen</a></h3>
+                <p class="tarjeta__meta">2010 · Película · Ciencia ficción</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="pretty-woman" data-tipo="pelicula" data-genero="romance" data-titulo="pretty woman">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/pretty-woman.jpeg" width="896" height="1200" alt="Cartel de Pretty Woman" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=pretty-woman" class="stretched-link">Pretty Woman</a></h3>
+                <p class="tarjeta__meta">1990 · Película · Romance</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="psicosis" data-tipo="pelicula" data-genero="terror" data-titulo="psicosis psycho">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/psicosis.jpeg" width="896" height="1200" alt="Cartel de Psicosis" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=psicosis" class="stretched-link">Psicosis</a></h3>
+                <p class="tarjeta__meta">1960 · Película · Terror</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="pulp-fiction" data-tipo="pelicula" data-genero="crimen" data-titulo="pulp fiction">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/pulp-fiction.jpeg" width="896" height="1200" alt="Cartel de Pulp Fiction" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=pulp-fiction" class="stretched-link">Pulp Fiction</a></h3>
+                <p class="tarjeta__meta">1994 · Película · Crimen</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="sin-salida" data-tipo="pelicula" data-genero="terror" data-titulo="sin salida get out">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/sin-salida.jpeg" width="896" height="1200" alt="Cartel de Sin salida" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=sin-salida" class="stretched-link">Sin salida</a></h3>
+                <p class="tarjeta__meta">2017 · Película · Terror</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="solo-ante-el-peligro" data-tipo="pelicula" data-genero="western" data-titulo="solo ante el peligro high noon">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/solo-ante-el-peligro.jpeg" width="896" height="1200" alt="Cartel de Solo ante el peligro" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=solo-ante-el-peligro" class="stretched-link">Solo ante el peligro</a></h3>
+                <p class="tarjeta__meta">1952 · Película · Western</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="surcos" data-tipo="pelicula" data-genero="drama" data-titulo="surcos">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/surcos.jpeg" width="896" height="1200" alt="Cartel de Surcos" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=surcos" class="stretched-link">Surcos</a></h3>
+                <p class="tarjeta__meta">1951 · Película · Drama</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="titanic" data-tipo="pelicula" data-genero="romance" data-titulo="titanic">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/titanic.jpeg" width="896" height="1200" alt="Cartel de Titanic" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=titanic" class="stretched-link">Titanic</a></h3>
+                <p class="tarjeta__meta">1997 · Película · Romance</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="troya" data-tipo="pelicula" data-genero="belico" data-titulo="troya troy">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/troya_optimizado.webp" width="896" height="1200" alt="Cartel de Troya" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=troya" class="stretched-link">Troya</a></h3>
+                <p class="tarjeta__meta">2004 · Película · Bélico</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="un-tranvia-llamado-deseo" data-tipo="pelicula" data-genero="drama" data-titulo="un tranvía llamado deseo a streetcar named desire">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/un-tranvia-llamado-deseo.jpeg" width="896" height="1200" alt="Cartel de Un tranvía llamado deseo" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=un-tranvia-llamado-deseo" class="stretched-link">Un tranvía llamado deseo</a></h3>
+                <p class="tarjeta__meta">1951 · Película · Drama</p>
+              </div>
+            </article>
+          </li>
+          <li class="col">
+            <article class="tarjeta" data-id="uno-de-los-nuestros" data-tipo="pelicula" data-genero="crimen" data-titulo="uno de los nuestros goodfellas">
+              <img class="tarjeta__cartel" src="media/img/Peliculas/uno-de-los-nuestros.jpeg" width="896" height="1200" alt="Cartel de Uno de los nuestros" loading="lazy">
+              <div class="tarjeta__cuerpo">
+                <h3 class="tarjeta__titulo"><a href="detalle.html?id=uno-de-los-nuestros" class="stretched-link">Uno de los nuestros</a></h3>
+                <p class="tarjeta__meta">1990 · Película · Crimen</p>
               </div>
             </article>
           </li>
           <li class="col">
             <article class="tarjeta" data-id="the-bear" data-tipo="serie" data-genero="comedia" data-titulo="the bear">
-              <img class="tarjeta__cartel" src="media/img/the-bear.jpg" width="600" height="900" alt="Cartel de The Bear" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/the-bear.jpg" width="600" height="900" alt="Cartel de The Bear" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=the-bear" class="stretched-link">The Bear</a></h3>
                 <p class="tarjeta__meta">2022 · Serie · Comedia</p>
@@ -201,7 +345,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="shogun" data-tipo="serie" data-genero="drama" data-titulo="shōgun">
-              <img class="tarjeta__cartel" src="media/img/shogun.jpg" width="600" height="900" alt="Cartel de Shōgun" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/shogun.jpg" width="600" height="900" alt="Cartel de Shōgun" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=shogun" class="stretched-link">Shōgun</a></h3>
                 <p class="tarjeta__meta">2024 · Serie · Drama</p>
@@ -210,7 +354,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="separacion-severance" data-tipo="serie" data-genero="ciencia-ficcion" data-titulo="separación severance">
-              <img class="tarjeta__cartel" src="media/img/separacion-severance.jpg" width="600" height="900" alt="Cartel de Separación" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/separacion-severance.jpg" width="600" height="900" alt="Cartel de Separación" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=separacion-severance" class="stretched-link">Separación</a></h3>
                 <p class="tarjeta__meta">2022 · Serie · Ciencia ficción</p>
@@ -219,7 +363,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="breaking-bad" data-tipo="serie" data-genero="drama" data-titulo="breaking bad">
-              <img class="tarjeta__cartel" src="media/img/breaking-bad.jpg" width="600" height="900" alt="Cartel de Breaking Bad" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/breaking-bad.jpg" width="600" height="900" alt="Cartel de Breaking Bad" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=breaking-bad" class="stretched-link">Breaking Bad</a></h3>
                 <p class="tarjeta__meta">2008 · Serie · Drama</p>
@@ -228,7 +372,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="dark" data-tipo="serie" data-genero="ciencia-ficcion" data-titulo="dark">
-              <img class="tarjeta__cartel" src="media/img/dark.jpg" width="600" height="900" alt="Cartel de Dark" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/dark.jpg" width="600" height="900" alt="Cartel de Dark" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=dark" class="stretched-link">Dark</a></h3>
                 <p class="tarjeta__meta">2017 · Serie · Ciencia ficción</p>
@@ -237,7 +381,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="the-office" data-tipo="serie" data-genero="comedia" data-titulo="the office">
-              <img class="tarjeta__cartel" src="media/img/the-office.jpg" width="600" height="900" alt="Cartel de The Office" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/the-office.jpg" width="600" height="900" alt="Cartel de The Office" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=the-office" class="stretched-link">The Office</a></h3>
                 <p class="tarjeta__meta">2005 · Serie · Comedia</p>
@@ -246,7 +390,7 @@
           </li>
           <li class="col">
             <article class="tarjeta" data-id="hermanos-de-sangre" data-tipo="serie" data-genero="belico" data-titulo="hermanos de sangre band of brothers">
-              <img class="tarjeta__cartel" src="media/img/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
+              <img class="tarjeta__cartel" src="media/img/Series/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=hermanos-de-sangre" class="stretched-link">Hermanos de sangre</a></h3>
                 <p class="tarjeta__meta">2001 · Serie · Bélico</p>
@@ -352,6 +496,9 @@
       </div>
     </div>
   </div>
+
+  <!-- Música de fondo (se activa y desactiva con el botón de la cabecera) -->
+  <audio id="musica-fondo" src="media/audio/late-night-at-the-pier_optimizado.mp3" loop preload="none"></audio>
 
   <!-- JavaScript de Bootstrap (incluye Popper), datos y lógica propia -->
   <script src="js/bootstrap.bundle.min.js"></script>
