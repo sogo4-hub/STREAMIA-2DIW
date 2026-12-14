@@ -7,6 +7,8 @@
      (../media/img/Peliculas/) y su vídeo (../media/video/).
    - cartel: JPEG/JPG de respaldo del <img>. cartelWebp: ruta base de los WebP
      (se le añade -300.webp y -600.webp; si cartelWebp896 es true, también .webp).
+   - video: MP4 de respaldo. El WebM tiene el mismo nombre con extensión .webm y el
+     póster es ../media/img/posters/<id>_poster.webp (script.js los deduce).
    Se usa un .js en vez de un .json para que funcione también
    abriendo la web sin servidor (file://).
    ============================================================= */

@@ -238,7 +238,9 @@ function iniciarBusqueda() {
 
 /* ---------- 5. REPRODUCIR ---------- */
 // Las películas abren su vídeo en un modal; las series (sin vídeo)
-// siguen mostrando el aviso de "próximamente"
+// siguen mostrando el aviso de "próximamente".
+// El <video> no lleva src: tiene dos <source> (WebM primero, MP4 de respaldo)
+// y el navegador usa el primero que sepa reproducir. Tampoco lleva poster en el HTML.
 function iniciarReproductor() {
   const boton = document.getElementById("btn-reproducir");
   const aviso = document.getElementById("aviso-reproductor");
@@ -247,16 +249,32 @@ function iniciarReproductor() {
   const toast = bootstrap.Toast.getOrCreateInstance(aviso);
   const modal = document.getElementById("modal-video");
   const video = document.getElementById("video-reproductor");
+  const fuenteWebm = document.getElementById("video-webm");
+  const fuenteMp4 = document.getElementById("video-mp4");
+  const descarga = document.getElementById("video-descarga");
   const musica = document.getElementById("musica-fondo");
   let musicaEnPausa = false;
 
   boton.addEventListener("click", () => {
-    const ruta = boton.dataset.video;
-    if (!ruta || !modal || !video) {
+    const mp4 = boton.dataset.video;
+    if (!mp4 || !modal || !video || !fuenteWebm || !fuenteMp4) {
       toast.show();
       return;
     }
-    if (video.getAttribute("src") !== ruta) video.setAttribute("src", ruta);
+    // Si la ficha cambió de película, se actualizan las fuentes y el póster.
+    // Tras cambiar un <source> hay que llamar a load(): el navegador
+    // no vuelve a elegir fuente por sí solo.
+    if (fuenteMp4.getAttribute("src") !== mp4) {
+      fuenteWebm.setAttribute("src", boton.dataset.videoWebm);
+      fuenteMp4.setAttribute("src", mp4);
+      if (descarga) descarga.setAttribute("href", mp4);
+      video.load();
+    }
+    // El póster se pone al pulsar Reproducir y no antes: así las fichas
+    // no descargan una imagen que el usuario quizá nunca llegue a ver.
+    if (boton.dataset.poster && video.getAttribute("poster") !== boton.dataset.poster) {
+      video.setAttribute("poster", boton.dataset.poster);
+    }
     bootstrap.Modal.getOrCreateInstance(modal).show();
   });
 
@@ -326,8 +344,16 @@ function iniciarDetalle() {
 
   // Vídeo del botón Reproducir (solo las películas tienen vídeo)
   const reproducir = document.getElementById("btn-reproducir");
-  if (item.video) reproducir.dataset.video = item.video;
-  else delete reproducir.dataset.video;
+  // video es el MP4; el WebM tiene el mismo nombre y el póster se llama <id>_poster.webp
+  if (item.video) {
+    reproducir.dataset.video = item.video;
+    reproducir.dataset.videoWebm = item.video.replace(/\.mp4$/, ".webm");
+    reproducir.dataset.poster = `../media/img/posters/${item.id}_poster.webp`;
+  } else {
+    delete reproducir.dataset.video;
+    delete reproducir.dataset.videoWebm;
+    delete reproducir.dataset.poster;
+  }
   const tituloVideo = document.getElementById("modal-video-titulo");
   if (tituloVideo) tituloVideo.textContent = item.titulo;
 

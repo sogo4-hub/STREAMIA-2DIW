@@ -70,7 +70,7 @@
             <h1 class="detalle__titulo" id="detalle-titulo">Senderos de gloria</h1>
             <p class="detalle__datos" id="detalle-datos">1957 · 88 min · Bélico</p>
             <div class="detalle__acciones">
-              <button type="button" class="btn btn-primary btn-ficha" id="btn-reproducir" data-video="../media/video/senderos-de-gloria_optimizado.mp4"><img class="btn-ficha__icono" src="../media/img/play-fill.svg" width="16" height="16" alt="">Reproducir</button>
+              <button type="button" class="btn btn-primary btn-ficha" id="btn-reproducir" data-video="../media/video/senderos-de-gloria_optimizado.mp4" data-video-webm="../media/video/senderos-de-gloria_optimizado.webm" data-poster="../media/img/posters/senderos-de-gloria_poster.webp"><img class="btn-ficha__icono" src="../media/img/play-fill.svg" width="16" height="16" alt="">Reproducir</button>
               <button type="button" class="btn btn-primary btn-ficha btn-mi-lista" data-id="senderos-de-gloria" aria-pressed="false"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"/></svg>Mi lista</button>
             </div>
           </div>
@@ -338,8 +338,10 @@
         </div>
         <div class="modal-body p-0">
           <div class="ratio ratio-16x9 reproductor">
-            <video id="video-reproductor" src="../media/video/senderos-de-gloria_optimizado.mp4" controls playsinline preload="none">
-              Tu navegador no puede reproducir este vídeo.
+            <video id="video-reproductor" controls playsinline preload="none" width="1280" height="720">
+              <source id="video-webm" src="../media/video/senderos-de-gloria_optimizado.webm" type="video/webm">
+              <source id="video-mp4" src="../media/video/senderos-de-gloria_optimizado.mp4" type="video/mp4">
+              <p>Tu navegador no puede reproducir este vídeo. <a id="video-descarga" href="../media/video/senderos-de-gloria_optimizado.mp4">Descárgalo aquí</a>.</p>
             </video>
           </div>
         </div>
