@@ -58,3 +58,8 @@ h2,
   height: auto;
   object-fit: cover;
 }
+
+// <picture> envuelve a <img>: se comporta como un bloque para no alterar la maquetación
+picture {
+  display: block;
+}

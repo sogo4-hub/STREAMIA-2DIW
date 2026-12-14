@@ -77,7 +77,14 @@
 
           <div class="col-12 col-md-4 col-xl-3 order-1 order-md-2">
             <figure class="detalle__poster">
-              <img class="imagen-adaptable" id="detalle-cartel" src="../media/img/Peliculas/senderos-de-gloria_optimizado.webp" width="896" height="1200" alt="Cartel de Senderos de gloria">
+              <picture>
+                <source id="detalle-cartel-webp" type="image/webp"
+                        srcset="../media/img/Peliculas/senderos-de-gloria_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/senderos-de-gloria_optimizado-600.webp 600w,
+                                ../media/img/Peliculas/senderos-de-gloria_optimizado.webp 896w"
+                        sizes="(min-width: 1200px) min(calc(25vw - 42px), 22rem), (min-width: 768px) min(calc(33.33vw - 32px), 22rem), 12rem">
+                <img class="imagen-adaptable" id="detalle-cartel" src="../media/img/Peliculas/senderos-de-gloria.jpeg" width="896" height="1200" alt="Cartel de Senderos de gloria" fetchpriority="high">
+              </picture>
             </figure>
           </div>
 
@@ -113,7 +120,13 @@
         <ul class="fila row flex-nowrap g-3" id="lista-relacionadas">
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Peliculas/la-batalla-de-argel.jpeg" width="896" height="1200" alt="Cartel de La batalla de Argel" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Peliculas/la-batalla-de-argel_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/la-batalla-de-argel_optimizado-600.webp 600w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Peliculas/la-batalla-de-argel.jpeg" width="896" height="1200" alt="Cartel de La batalla de Argel" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-batalla-de-argel" class="stretched-link">La batalla de Argel</a></h3>
                 <p class="tarjeta__meta">1966 · Película · Bélico</p>
@@ -122,7 +135,14 @@
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Peliculas/troya_optimizado.webp" width="896" height="1200" alt="Cartel de Troya" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Peliculas/troya_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/troya_optimizado-600.webp 600w,
+                                ../media/img/Peliculas/troya_optimizado.webp 896w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Peliculas/troya.jpeg" width="896" height="1200" alt="Cartel de Troya" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=troya" class="stretched-link">Troya</a></h3>
                 <p class="tarjeta__meta">2004 · Película · Bélico</p>
@@ -131,7 +151,13 @@
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Series/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Series/hermanos-de-sangre_optimizado-300.webp 300w,
+                                ../media/img/Series/hermanos-de-sangre_optimizado-600.webp 600w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Series/hermanos-de-sangre.jpg" width="600" height="900" alt="Cartel de Hermanos de sangre" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=hermanos-de-sangre" class="stretched-link">Hermanos de sangre</a></h3>
                 <p class="tarjeta__meta">2001 · Serie · Bélico</p>
@@ -140,7 +166,13 @@
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Peliculas/interstellar.jpeg" width="896" height="1200" alt="Cartel de Interstellar" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Peliculas/interstellar_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/interstellar_optimizado-600.webp 600w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Peliculas/interstellar.jpeg" width="896" height="1200" alt="Cartel de Interstellar" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=interstellar" class="stretched-link">Interstellar</a></h3>
                 <p class="tarjeta__meta">2014 · Película · Ciencia ficción</p>
@@ -149,7 +181,13 @@
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Peliculas/joker.jpeg" width="896" height="1200" alt="Cartel de Joker" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Peliculas/joker_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/joker_optimizado-600.webp 600w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Peliculas/joker.jpeg" width="896" height="1200" alt="Cartel de Joker" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=joker" class="stretched-link">Joker</a></h3>
                 <p class="tarjeta__meta">2019 · Película · Crimen</p>
@@ -158,7 +196,13 @@
           </li>
           <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
             <article class="tarjeta">
-              <img class="tarjeta__cartel" src="../media/img/Peliculas/la-guerra-de-las-galaxias.jpeg" width="896" height="1200" alt="Cartel de La guerra de las galaxias" loading="lazy">
+              <picture>
+                <source type="image/webp"
+                        srcset="../media/img/Peliculas/la-guerra-de-las-galaxias_optimizado-300.webp 300w,
+                                ../media/img/Peliculas/la-guerra-de-las-galaxias_optimizado-600.webp 600w"
+                        sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+                <img class="tarjeta__cartel" src="../media/img/Peliculas/la-guerra-de-las-galaxias.jpeg" width="896" height="1200" alt="Cartel de La guerra de las galaxias" loading="lazy">
+              </picture>
               <div class="tarjeta__cuerpo">
                 <h3 class="tarjeta__titulo"><a href="detalle.html?id=la-guerra-de-las-galaxias" class="stretched-link">La guerra de las galaxias</a></h3>
                 <p class="tarjeta__meta">1977 · Película · Ciencia ficción</p>
@@ -173,7 +217,14 @@
     <template id="plantilla-tarjeta">
       <li class="col-7 col-sm-5 col-md-4 col-lg-3 col-xl-2">
         <article class="tarjeta">
-          <img class="tarjeta__cartel" src="../media/img/Peliculas/senderos-de-gloria_optimizado.webp" width="896" height="1200" alt="" loading="lazy">
+          <picture>
+            <source type="image/webp"
+                    srcset="../media/img/Peliculas/senderos-de-gloria_optimizado-300.webp 300w,
+                            ../media/img/Peliculas/senderos-de-gloria_optimizado-600.webp 600w,
+                            ../media/img/Peliculas/senderos-de-gloria_optimizado.webp 896w"
+                    sizes="(min-width: 1200px) calc(16.67vw - 51px), (min-width: 992px) calc(25vw - 46px), (min-width: 768px) calc(33.33vw - 49px), (min-width: 576px) calc(41.67vw - 45px), calc(58.33vw - 47px)">
+            <img class="tarjeta__cartel" src="../media/img/Peliculas/senderos-de-gloria.jpeg" width="896" height="1200" alt="" loading="lazy">
+          </picture>
           <div class="tarjeta__cuerpo">
             <h3 class="tarjeta__titulo"><a href="detalle.html" class="stretched-link">Título</a></h3>
             <p class="tarjeta__meta">Año · Tipo · Género</p>

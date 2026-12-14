@@ -282,6 +282,13 @@ function iniciarReproductor() {
   });
 }
 
+/* Srcset WebP de un cartel a partir de su ruta base (catalogo.js): -300, -600 y, si existe, 896 px */
+function srcsetCartel(item) {
+  const tallas = [`${item.cartelWebp}-300.webp 300w`, `${item.cartelWebp}-600.webp 600w`];
+  if (item.cartelWebp896) tallas.push(`${item.cartelWebp}.webp 896w`);
+  return tallas.join(", ");
+}
+
 /* ---------- 6. FICHA DINÁMICA (detalle.html?id=...) ---------- */
 function iniciarDetalle() {
   const titulo = document.getElementById("detalle-titulo");
@@ -310,6 +317,7 @@ function iniciarDetalle() {
     : `${item.anio} · ${item.duracion} min · ${item.genero}`;
 
   const cartel = document.getElementById("detalle-cartel");
+  document.getElementById("detalle-cartel-webp").srcset = srcsetCartel(item);
   cartel.src = item.cartel;
   cartel.alt = `Cartel de ${item.titulo}`;
 
@@ -357,6 +365,7 @@ function iniciarDetalle() {
   lista.replaceChildren(...relacionadas.map((c) => {
     const nodo = plantilla.content.cloneNode(true);
     const img = nodo.querySelector(".tarjeta__cartel");
+    nodo.querySelector("source").srcset = srcsetCartel(c);
     const enlace = nodo.querySelector(".tarjeta__titulo a");
     img.src = c.cartel;
     img.alt = `Cartel de ${c.titulo}`;
