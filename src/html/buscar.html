@@ -624,6 +624,16 @@
     </div>
   </footer>
 
+  <!-- Reproductor de la banda sonora: flotante, abajo a la izquierda -->
+  <section class="banda-sonora" aria-labelledby="banda-sonora-titulo">
+    <h2 class="banda-sonora__titulo" id="banda-sonora-titulo">Banda sonora: Late Night at the Pier</h2>
+    <audio id="musica-fondo" class="banda-sonora__audio" controls loop preload="none">
+      <source src="../media/audio/late-night-at-the-pier_optimizado.ogg" type="audio/ogg">
+      <source src="../media/audio/late-night-at-the-pier_optimizado.mp3" type="audio/mpeg">
+      <p>Tu navegador no puede reproducir audio. <a href="../media/audio/late-night-at-the-pier_optimizado.mp3">Descarga la pista</a>.</p>
+    </audio>
+  </section>
+
   <!-- Modal de acceso: formulario con validación (Perfil) -->
   <div class="modal fade modal-acceso" id="modal-acceso" tabindex="-1" role="dialog" aria-labelledby="modal-acceso-titulo" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
@@ -704,8 +714,6 @@
     </div>
   </div>
 
-  <!-- Música de fondo (se activa y desactiva con el botón de la cabecera) -->
-  <audio id="musica-fondo" src="../media/audio/late-night-at-the-pier_optimizado.mp3" loop preload="none"></audio>
 
   <!-- JavaScript de Bootstrap (incluye Popper), datos y lógica propia -->
   <script src="../js/bootstrap.bundle.min.js"></script>

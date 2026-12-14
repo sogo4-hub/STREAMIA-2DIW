@@ -404,8 +404,10 @@ function iniciarDetalle() {
 }
 
 /* ---------- 7. MÚSICA DE FONDO ---------- */
-// Empieza apagada. Si se activa, se recuerda (localStorage) y al cambiar
-// de página continúa por donde iba (sessionStorage). Si el navegador
+// Empieza apagada. Se controla con el botón de la cabecera o con el reproductor
+// del pie (<audio controls>); los dos se mantienen sincronizados escuchando los
+// eventos play y pause del propio <audio>. Si se activa, se recuerda (localStorage)
+// y al cambiar de página continúa por donde iba (sessionStorage). Si el navegador
 // bloquea la reproducción automática, arranca con la primera interacción.
 function iniciarMusica() {
   const boton = document.getElementById("btn-musica");
@@ -430,6 +432,22 @@ function iniciarMusica() {
       pintar(false);
       guardar("streamia-musica", "off");
     }
+  });
+
+  // El botón sigue al reproductor: cualquier play o pause del <audio> lo actualiza
+  audio.addEventListener("play", () => pintar(true));
+  audio.addEventListener("pause", () => pintar(false));
+
+  // Si el usuario usa los controles del reproductor del pie, también se recuerda su elección.
+  // Excepciones: la pausa que se hace sola al abrir un vídeo (el modal está abierto) y
+  // cualquier pausa al salir de la página no cambian lo que el usuario había elegido.
+  const modalVideo = document.getElementById("modal-video");
+  let saliendo = false;
+  window.addEventListener("pagehide", () => { saliendo = true; });
+  audio.addEventListener("play", () => guardar("streamia-musica", "on"));
+  audio.addEventListener("pause", () => {
+    if (saliendo || modalVideo?.classList.contains("show")) return;
+    guardar("streamia-musica", "off");
   });
 
   // Posición de la canción al salir de la página
