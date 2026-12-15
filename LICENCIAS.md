@@ -1,12 +1,12 @@
 # LICENCIAS · Recursos multimedia de STREAMIA
 
-Procedencia, autoría y licencia de los recursos multimedia del proyecto (Práctica RA3 · DIW · 2.º DAW).
+Procedencia, autoría y licencia de los recursos multimedia del proyecto (Prácticas RA3 y RA4 · DIW · 2.º DAW).
 
 - Autor del proyecto: Julián García Sogo
-- Última actualización: 27/11/2026
-- Los originales están en [`media-bruto/`](media-bruto/) y las copias que usa la web, en [`src/media/`](src/media/). Los recursos que ya se han optimizado (carteles y vídeos de tres películas y la música de fondo) están en [`media-tratada/`](media-tratada/) y, copiados con el mismo nombre (sufijo `_optimizado`), en `src/media/`, donde sustituyen a sus equivalentes sin optimizar (apartados 2.5 y 2.6).
+- Última actualización: 14/12/2026
+- Los originales están en [`media-bruto/`](media-bruto/) y las copias que usa la web, en [`src/media/`](src/media/). Los recursos que se optimizaron a mano en la RA3 (carteles y vídeos de tres películas y la música de fondo) están en [`media-tratada/`](media-tratada/) y, copiados con el mismo nombre (sufijo `_optimizado`), en `src/media/`, donde sustituyen a sus equivalentes sin optimizar (apartados 2.5 y 2.6). En la RA4 se han generado, a partir de todos ellos, formatos adicionales (WebP, WebM, OGG, pósters) que solo viven en `src/media/` (apartado 2.7).
 
-> **Estado:** documento en construcción. Solo 7 recursos de `src/media/` están optimizados: los carteles y vídeos de Matrix, Senderos de Gloria y Troya y la música de fondo (apartados 2.5 y 2.6). El resto de copias de `src/media/` todavía no están optimizadas (conversión a WebP, redimensionado, compresión de vídeo y audio, fundidos): se hará en un paso posterior.
+> **Estado (14/12/2026):** de los recursos originales, 7 se optimizaron a mano en la RA3 (carteles y vídeos de Matrix, Senderos de Gloria y Troya y la música de fondo; apartados 2.5 y 2.6). En la RA4 se han generado formatos derivados de **todo** el catálogo (carteles WebP en dos tamaños, pósters de vídeo, vídeos WebM y audio OGG; apartado 2.7). Los JPEG y MP4 originales de `src/media/` se mantienen como alternativa para los navegadores que no admitan los formatos nuevos.
 
 ## 1. Resumen
 
@@ -16,6 +16,12 @@ Procedencia, autoría y licencia de los recursos multimedia del proyecto (Práct
 | Vídeos de películas | 27 | Generados con IA (Gemini) en un proyecto de un curso anterior | Términos de uso de Gemini (apartado 2) | `src/media/video/` |
 | Música de fondo de la web | 1 | Generada con IA (Gemini) | Términos de uso de Gemini (apartado 2) | `src/media/audio/` |
 | Versiones optimizadas de 3 carteles y 3 vídeos (Matrix, Senderos de Gloria, Troya) y de la música de fondo | 7 | Generados con IA (Gemini) y tratados después con GIMP, HandBrake y Audacity | Los mismos que el original (apartados 2.2 y 2.6) | `media-tratada/` y `src/media/` (mismo nombre, con sufijo `_optimizado`) |
+| Carteles WebP de 300 y 600 px (RA4) | 68 | Derivados con Pillow de los carteles de las 27 películas (IA, Gemini) y de las 7 series (Google) | La misma que el cartel del que derivan (apartado 2.7) | `src/media/img/Peliculas/` y `src/media/img/Series/` |
+| Fotograma del destacado en WebP de 480 y 807 px (RA4) | 2 | Derivados del fotograma de *Senderos de gloria* (Google; no IA) | La misma que el original (apartado 3.2) | `src/media/img/Peliculas/` |
+| Pósters de vídeo en WebP (RA4) | 27 | Un fotograma de cada vídeo de las películas, extraído con FFmpeg | La misma que el vídeo (apartado 2.7) | `src/media/img/posters/` |
+| Vídeos WebM de las películas (RA4) | 27 | Conversión con FFmpeg de los MP4 de las películas (Gemini) | La misma que el vídeo (apartado 2.7) | `src/media/video/` |
+| Música de fondo en OGG (RA4) | 1 | Conversión con FFmpeg del MP3 optimizado (Gemini) | La misma que la música (apartado 2.7) | `src/media/audio/` |
+| Favicon (RA4) | 1 | Diseño propio sencillo, escrito en SVG con ayuda de Claude (apartado 6) | Sin licencia de terceros (apartado 6) | `src/media/img/favicon.svg` |
 | Carteles de series | 7 | Búsqueda de imágenes de Google (no generados con IA) | Obras con copyright de sus titulares (apartado 3.1) | `src/media/img/Series/` |
 | Fotograma del destacado de Inicio | 1 | Búsqueda de imágenes de Google (fotograma de la película; no generado con IA) | Obra con copyright de sus titulares (apartado 3.2) | `src/media/img/Peliculas/` |
 | Icono «play-fill» | 1 | Bootstrap Icons | MIT (apartado 4) | `src/media/img/` |
@@ -74,7 +80,7 @@ No hay constancia escrita (correo o mensaje) de esta autorización.
 
 ### 2.4 Vídeos de las películas (27)
 
-Cada vídeo se reproduce con el botón «Reproducir» de la ficha de su película (`detalle.html?id=...`).
+Cada vídeo se reproduce con el botón «Reproducir» de la ficha de su película (`detalle.html?id=...`). Desde la RA4 la web carga primero la versión `.webm` de cada vídeo y, si el navegador no la admite, el `.mp4` que figura en la tabla (apartado 2.7).
 
 | Película | Original | Archivo de la web | Herramienta | Fecha de generación |
 |---|---|---|---|---|
@@ -108,7 +114,7 @@ Cada vídeo se reproduce con el botón «Reproducir» de la ficha de su películ
 
 ### 2.5 Música de fondo
 
-Suena en las tres páginas y se activa o desactiva con el botón de la cabecera.
+Suena en las tres páginas y se activa o desactiva con el botón de la cabecera o con el reproductor flotante de audio (desde la RA4, con `<source>` OGG y MP3; apartado 2.7).
 
 | Descripción | Original | Archivo de la web | Herramienta | Fecha de generación |
 |---|---|---|---|---|
@@ -140,11 +146,26 @@ Los recursos originales siguen en `media-bruto/` y en las tablas 2.3 y 2.4, sin 
 - En el vídeo de Matrix falta aplicar «Optimizar para Web» al archivo definitivo.
 - Tamaños y porcentajes de reducción (audio: 3.634.237 → 1.989.903 bytes, −45,25 %): véase el apartado «Tratamiento multimedia (RA3)» de [`README.md`](README.md).
 
+### 2.7 Formatos derivados generados en la RA4 (14/12/2026)
+
+Para adaptar la web a distintos dispositivos y navegadores se han generado, a partir de los recursos anteriores, formatos adicionales que **no cambian la procedencia ni las condiciones de uso del recurso original**: los derivados de contenido generado con IA siguen siendo contenido generado con IA (Gemini, apartados 2.1 y 2.2) y los de recursos de terceros siguen siendo obras con copyright de sus titulares (apartado 3). No se atribuye a ninguno licencia Creative Commons ni se declara de dominio público.
+
+Responsable del proceso: Julián García (Julián García Sogo), con las herramientas **Pillow** (Python) y **FFmpeg**, ejecutadas con ayuda de Claude (Anthropic) y con los comandos documentados en [`README.md`](README.md). Los originales y los archivos de las tablas anteriores no se han modificado.
+
+| Derivado | Cantidad | Procede de | Herramienta | Ubicación y nombre |
+|---|---|---|---|---|
+| Carteles WebP de 300 y 600 px de ancho | 68 (34 títulos × 2 tamaños) | Los 27 carteles de películas (2.3) y los 7 de series (3.1) | Pillow, WebP con pérdida (calidad 80) | `src/media/img/Peliculas/` y `src/media/img/Series/`: `<nombre>_optimizado-300.webp` y `-600.webp` |
+| Carteles JPEG de respaldo de tres películas | 3 | Los carteles originales de Matrix, Senderos de gloria y Troya (copia de `media-tratada/img/`) | Ninguna (copia) | `src/media/img/Peliculas/matrix.jpeg`, `senderos-de-gloria.jpeg` y `troya.jpeg` |
+| Fotograma del destacado en WebP (480 × 212 y 807 × 356 px) | 2 | `senderos-de-gloria_horizontal.jpg` (apartado 3.2) | Pillow | `src/media/img/Peliculas/senderos-de-gloria_horizontal_optimizado-480.webp` y `-807.webp` |
+| Pósters de vídeo en WebP (ancho máx. 960 px) | 27 | Un fotograma (segundo 1) de cada vídeo de película (2.4) | FFmpeg | `src/media/img/posters/<id>_poster.webp` |
+| Vídeos WebM (VP9 + Opus, hasta 1280 px de ancho) | 27 | Los MP4 de las películas, incluidos los tres optimizados (2.4 y 2.6) | FFmpeg | `src/media/video/<mismo nombre que el MP4>.webm` |
+| Audio OGG (Vorbis, 96 kbps) | 1 | `late-night-at-the-pier_optimizado.mp3` (2.5 y 2.6) | FFmpeg | `src/media/audio/late-night-at-the-pier_optimizado.ogg` |
+
 ## 3. Recursos que no son contenido generado con IA
 
 ### 3.1 Carteles de las series (7)
 
-Los carteles de las series no están generados con IA. Se obtuvieron mediante la búsqueda de imágenes de Google; no se registró la página concreta de la que se descargó cada uno. Son obras con copyright de sus titulares: **no** están bajo licencia Creative Commons ni son de dominio público. Se incluyen solo con fines educativos dentro de esta práctica académica. La columna «Titular / distribuidor oficial» indica la cadena o productora de cada serie, no la página de descarga.
+Los carteles de las series no están generados con IA. Se obtuvieron mediante la búsqueda de imágenes de Google; no se registró la página concreta de la que se descargó cada uno. Son obras con copyright de sus titulares: **no** están bajo licencia Creative Commons ni son de dominio público. Se incluyen solo con fines educativos dentro de esta práctica académica. Sus versiones WebP de 300 y 600 px (apartado 2.7) tienen los mismos derechos. La columna «Titular / distribuidor oficial» indica la cadena o productora de cada serie, no la página de descarga.
 
 | Serie | Archivo | Fuente | Titular / distribuidor oficial | Derechos |
 |---|---|---|---|---|
@@ -174,5 +195,11 @@ Los carteles de las series no están generados con IA. Se obtuvieron mediante la
 |---|---|---|---|
 | Tipografía Inter (400, 500 y 700) | © 2016 The Inter Project Authors · https://github.com/rsms/inter | SIL Open Font License 1.1 | `src/fonts/` (texto completo en `src/fonts/LICENSE-Inter.txt`) |
 | Bootstrap 5.3.8 (Sass y JS) | © 2011-2025 The Bootstrap Authors | MIT | `src/scss/bootstrap/` (texto completo en `src/scss/bootstrap/LICENSE`) y `src/js/bootstrap.bundle.min.js` |
-| Iconos del botón de música (altavoz tachado y altavoz con ondas), incrustados en el HTML | Trazados a partir de los iconos `volume-x` y `volume-2` de Feather Icons (https://feathericons.com) | MIT | `src/index.html`, `src/buscar.html`, `src/detalle.html` |
-| Iconos de perfil, tema claro/oscuro y Mi lista, incrustados en el HTML (`person-circle`, `moon`, `sun` y `plus-lg`) | Bootstrap Icons 1.13 (The Bootstrap Authors) · https://icons.getbootstrap.com | MIT | `src/index.html`, `src/buscar.html`, `src/detalle.html` (`plus-lg` solo en `detalle.html`) |
+| Iconos del botón de música (altavoz tachado y altavoz con ondas), incrustados en el HTML | Trazados a partir de los iconos `volume-x` y `volume-2` de Feather Icons (https://feathericons.com) | MIT | `src/html/index.html`, `src/html/buscar.html`, `src/html/detalle.html` |
+| Iconos de perfil, tema claro/oscuro y Mi lista, incrustados en el HTML (`person-circle`, `moon`, `sun` y `plus-lg`) | Bootstrap Icons 1.13 (The Bootstrap Authors) · https://icons.getbootstrap.com | MIT | `src/html/index.html`, `src/html/buscar.html`, `src/html/detalle.html` (`plus-lg` solo en `detalle.html`) |
+
+## 6. Recursos de creación propia
+
+| Archivo | Descripción | Autoría | Licencia |
+|---|---|---|---|
+| `src/media/img/favicon.svg` | Icono de la pestaña del navegador: un cuadrado de esquinas redondeadas en rojo (`#E11D48`) con un triángulo de reproducción blanco. Es una forma geométrica sencilla y no copia ningún logotipo existente. | Diseño encargado por Julián García (Julián García Sogo) y escrito como SVG con ayuda de Claude (Anthropic), 14/12/2026 | Sin licencia de terceros: no usa recursos de ningún banco ni de ninguna otra obra. Es parte de esta práctica académica. |
