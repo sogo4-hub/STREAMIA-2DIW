@@ -325,7 +325,7 @@ Estimación hecha antes de la captura, solo con el tamaño de las imágenes de l
 - Los vídeos no tienen **subtítulos** (`<track>` VTT) ni hay una transcripción de la música.
 - El cartel de la ficha por defecto (Senderos de gloria) se descarga antes de que el script ponga el del título pedido: unos 70 KB que se podrían ahorrar.
 - La píldora del reproductor tapa una esquina del contenido mientras se desplaza la página.
-- Se ha probado en Chrome (y en Edge para las mediciones). Firefox y Safari no se han probado todavía; los resultados de las pruebas se recogen en `TESTING.md`.
+- Se ha probado en Chrome y Firefox (y en Edge para las mediciones de rendimiento); Safari no se ha podido probar desde Windows y sus respaldos MP4 y MP3 no están comprobados. En Firefox con vista adaptable de móvil se descarga también el destacado de 807 px (49 KB), que en Chrome no se pide; en Chrome la consola avisa de `aria-hidden` al cerrar el modal del vídeo. Los resultados están en `TESTING.md`.
 - Se descartó una animación en `<canvas>` (por ejemplo, el progreso de la música) porque no aportaba nada a la página.
 
 
