@@ -9540,6 +9540,18 @@ picture {
 .cabecera .navbar-toggler:focus {
   box-shadow: none;
 }
+@media (max-width: 575.98px) {
+  .cabecera .marca {
+    font-size: 1.5rem;
+  }
+  .cabecera .acciones {
+    gap: 0.25rem;
+  }
+  .cabecera .navbar-toggler {
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+}
 
 .acciones {
   display: flex;

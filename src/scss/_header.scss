@@ -89,6 +89,23 @@
       box-shadow: none;
     }
   }
+
+  // Móviles estrechos: logo, tres botones y hamburguesa caben en una sola fila.
+  // A 390 px faltaban 6 px y el hamburguesa bajaba a una segunda línea.
+  @media (max-width: 575.98px) {
+    .marca {
+      font-size: 1.5rem;
+    }
+
+    .acciones {
+      gap: .25rem;
+    }
+
+    .navbar-toggler {
+      padding-right: .5rem;
+      padding-left: .5rem;
+    }
+  }
 }
 
 // Acciones siempre visibles: tema y perfil
